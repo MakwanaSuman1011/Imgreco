@@ -1,0 +1,7 @@
+Flask>=2.0
+tensorflow>=2.11
+opencv-python
+numpy
+pillow
+gunicorn
+Werkzeug

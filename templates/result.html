@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Result</title>
+    <link rel="stylesheet" href="/static/css/styles.css">
+  </head>
+  <body>
+    <div class="container">
+      <h1>Prediction Result</h1>
+      <img src="/static/uploads/{{ filename }}" alt="uploaded image" style="max-width:300px">
+      <h2>Label: {{ label }}</h2>
+      <p>Confidence: {{ confidence }}</p>
+      <a href="/">Try another image</a>
+    </div>
+  </body>
+</html>
